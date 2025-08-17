@@ -10,6 +10,12 @@ const myPlaintextPassword = 'sUperpassw0rd!';
 const someOtherPlaintextPassword = 'pass123';
 
 
+// debug
+// Route GET sur la racine
+app.get('/', (req, res) => {
+  res.send('Hello World');
+});
+
 //START_ASYNC -do not remove notes, place code between correct pair of notes.
 
 
